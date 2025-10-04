@@ -1,0 +1,13 @@
+
+  Trader Performance vs Market Sentiment – Data Science Assignment
+
+## Files and Structure:
+- notebook_1.ipynb: Jupyter Notebook with full analysis and code.
+- csv_files/: Contains all datasets and processed CSV files.
+- outputs/: Contains all visualization images (PNG format).
+- ds_report.pdf: Final analysis report with insights and recommendations.
+
+## How to Use:
+1. Open notebook_1.ipynb in Google Colab or Jupyter to view analysis.
+2. Refer to ds_report.pdf for final summarized insights.
+3. Explore csv_files and outputs folders for supporting data and visuals.
